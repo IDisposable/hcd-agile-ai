@@ -13,6 +13,6 @@
     "vitepress-plugin-mermaid": "^2.0.17"
   },
   "dependencies": {
-    "mermaid": "^11.13.0"
+    "mermaid": "^11.15.0"
   }
 }
